@@ -6,7 +6,7 @@ function Footer2() {
   return (
     <div className="footerwholediv">
       <div className="eachfootercolumn">
-        <img src={nykaimg} className="footerLogo1"></img>
+        <img src={nykaimg} className="footerLogo1" alt="nykaimg"></img>
         <div>
           <p>Who are we?</p>
           <p>Careers</p>

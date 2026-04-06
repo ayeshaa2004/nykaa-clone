@@ -17,7 +17,7 @@ function Categorieswise() {
         <p className="eachitem">Men</p>
         <p className="eachitem">Fragnance</p>
         <p className="eachitem">Lingerie & Accessories</p>
-        <img src={img}></img>
+        <img src={img} alt="categoriess"></img>
       </div>
     </div>
   );

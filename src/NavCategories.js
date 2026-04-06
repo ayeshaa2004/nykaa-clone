@@ -50,7 +50,7 @@ function NavCategories() {
       <div className="second__navdiv">
         <img
           src="https://upload.wikimedia.org/wikipedia/commons/0/00/Nykaa_New_Logo.svg"
-          className="nav__icon"
+          className="nav__icon" alt="img"
         ></img>
         <div className="div__category">
           <span className="visibilityclass">Categories</span>

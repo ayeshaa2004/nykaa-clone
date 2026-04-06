@@ -32,7 +32,7 @@ function Footer() {
           flexDirection: "column",
           gap: "5px",
           width: "33%",
-          alignItems:"center"
+          alignItems: "center",
         }}
       >
         <div className="downloadapp__div">
@@ -40,8 +40,16 @@ function Footer() {
           <p>EXPERIANCE THE NYKAA MOBILE APP</p>
         </div>
         <div className="imgs__div">
-          <img src={googleimg} className="googleplay__img"></img>
-          <img src={appstoreimg} className="playstore__img"></img>
+          <img
+            src={googleimg}
+            className="googleplay__img"
+            alt="googleimg"
+          ></img>
+          <img
+            src={appstoreimg}
+            className="playstore__img"
+            alt="googleimg"
+          ></img>
         </div>
       </div>
       <div

@@ -146,11 +146,11 @@ function Nykaabody() {
       <div className="nykaabody__div">
         <img
           src="https://images-static.nykaa.com/uploads/74ea21b4-a9aa-4d99-9b84-61d0a5e8f05b.jpg?tr=cm-pad_resize,w-1800"
-          className="banner__img"
+          className="banner__img" alt="img"
         ></img>
         <img
           src="https://images-static.nykaa.com/uploads/a1d23c53-c5c5-45ca-ad99-73e7c0aabe36.gif"
-          className="banner__gif"
+          className="banner__gif" alt="img"
         ></img>
       </div>
       {/* <Slider {...settings}> */}
@@ -203,7 +203,7 @@ function Nykaabody() {
       {/* </Slider> */}
       <img
         src="https://images-static.nykaa.com/uploads/3b7f518c-6978-4975-9168-207e77fed6c9.jpg?tr=cm-pad_resize,w-1800"
-        className="offers__img"
+        className="offers__img" alt="img"
       ></img>
       <div className="eachOffer__img">
         {offerimgs.map((img) => (
@@ -215,7 +215,7 @@ function Nykaabody() {
         ))}
       </div>
       <div className="markdownitems__div">
-        <img src="https://images-static.nykaa.com/uploads/68be0a3b-f541-416b-ae11-af63fcdb342b.jpg?tr=cm-pad_resize,w-1800"></img>
+        <img src="https://images-static.nykaa.com/uploads/68be0a3b-f541-416b-ae11-af63fcdb342b.jpg?tr=cm-pad_resize,w-1800" alt="img"></img>
         <div className="markdownitems__styling">
           {markdownItemsContents.map((item) => (
             <MarkdownItems
