@@ -1,0 +1,41 @@
+.imageandoffer {
+  position: relative;
+}
+
+.imgstyle {
+  height: 200px;
+  border-radius: 12px;
+}
+.offertext__style {
+  padding: 18px;
+  position: absolute;
+  bottom: 30px;
+}
+.giftOffer__style {
+  padding: 18px;
+  position: absolute;
+  bottom: 10px;
+  font-size: 20px;
+}
+@media (max-width:600px){
+  .imageandoffer {
+  position: relative;
+}
+
+.imgstyle {
+  height: 150px;
+  border-radius: 12px;
+}
+.offertext__style {
+  padding: 18px;
+  position: absolute;
+  bottom: 25px;
+}
+.giftOffer__style {
+  padding: 18px;
+  position: absolute;
+  bottom: 0px;
+  font-size: 20px;
+}
+
+}

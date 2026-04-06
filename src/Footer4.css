@@ -1,0 +1,13 @@
+.policydiv{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.footer4div{
+      background-color: rgb(241, 19, 111);
+      color: white;
+      font-size: small;
+padding: 12px;
+font-weight: 600;
+}

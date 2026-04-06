@@ -1,0 +1,133 @@
+.banner__img {
+  object-fit: contain;
+  height: 400px;
+  width: 100%;
+}
+.banner__gif {
+  height: 35px;
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  width: 100%;
+}
+.nykaabody__div {
+  position: relative;
+}
+
+.shopping__divstyle {
+  margin: 20px;
+  position: relative;
+}
+.offers__img {
+  width: 100%;
+  display: flex;
+  margin: 20px;
+}
+.eachOffer__img {
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.markdownitems__div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 20px;
+}
+.markdownitems__styling {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.custom-arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 20;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.custom-arrow.next {
+  right: 10px;
+}
+
+.custom-arrow.prev {
+  left: 10px;
+}
+
+@media (max-width:600px){
+  .banner__img {
+  object-fit: contain;
+  height: 100px;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+}
+.banner__gif {
+  position: absolute;
+  bottom: -10px;
+  object-fit: contain;
+
+}
+.offers__img{
+  object-fit: contain;
+}
+
+
+.eachOffer__img {
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+.markdownitems__div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 20px;
+}
+.markdownitems__styling {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.custom-arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 25px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 20;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.custom-arrow.next {
+  right: 10px;
+}
+
+.custom-arrow.prev {
+  left: 10px;
+}
+}

@@ -1,0 +1,124 @@
+.outerFooterdiv {
+  height: 150px;
+  background-color: #4a4a4a;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.email__div {
+  display: flex;
+  gap: 15px;
+}
+.input__div > input {
+  padding: 5px 3px;
+  background-color: #4a4a4a;
+  color: white;
+  outline: none;
+  border: white;
+  border-bottom: 1px solid white;
+}
+.input__div > button {
+  padding: 6px 5px;
+  background-color: #4a4a4a;
+  border: 1px solid white;
+  color: white;
+}
+.input__div {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.downloadapp__div {
+  display: flex;
+  gap: 10px;
+}
+.footer__img {
+  height: 50px;
+  background-color: #4a4a4a;
+}
+.imgs__div {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.googleplay__img {
+  height: 30px;
+  border-radius: 12px;
+  border: 1px solid white;
+}
+.playstore__img {
+  height: 30px;
+  border-radius: 12px;
+  border: 1px solid white;
+}
+.contactdetails__div {
+  display: flex;
+  gap: 10px;
+}
+@media (max-width: 600px) {
+  .outerFooterdiv {
+    height: 150px;
+    background-color: #4a4a4a;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: small;
+  }
+
+  .email__div {
+    display: flex;
+
+  }
+  .input__div > input {
+    padding: 5px 3px;
+    background-color: #4a4a4a;
+    color: white;
+    outline: none;
+    border: white;
+    border-bottom: 1px solid white;
+  }
+  .input__div > button {
+    padding: 6px 5px;
+    background-color: #4a4a4a;
+    border: 1px solid white;
+    color: white;
+  }
+  .input__div {
+    display: flex;
+    width: 30px;
+    gap: 10px;
+    justify-content: center;
+  }
+  .downloadapp__div {
+    display: flex;
+    gap: 5px;
+  }
+  .footer__img {
+    height: 50px;
+    background-color: #4a4a4a;
+  }
+  .imgs__div {
+    display: flex;
+    flex-direction: column;
+    height: 80px;
+    width: 80px;
+    gap: 5px;
+  }
+  .googleplay__img {
+    height: 30px;
+    border-radius: 12px;
+    border: 1px solid white;
+  }
+  .playstore__img {
+    height: 30px;
+    border-radius: 12px;
+    border: 1px solid white;
+  }
+  .contactdetails__div {
+    display: flex;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.categories__div {
+  display: flex;
+  color: #333;
+  margin: auto;
+  padding-top: 10px;
+  position: static;
+  width: fit-content;
+  justify-content: space-between;
+}
+.categories__div > img {
+  height: 32px;
+}
+
+@media (max-width: 600px) {
+  .categories__div {
+    display: flex;
+    gap: 20px;
+    color: #333;
+    margin: auto;
+    padding-top: 10px;
+    position: static;
+    flex-wrap: wrap;
+    display: none;
+  }
+  .categories__div > img {
+    height: 32px;
+    visibility: hidden;
+  }
+}

@@ -1,0 +1,57 @@
+.nav-item {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%; /* appears below navbar */
+  left: 0;
+  width: 320px;
+  text-align: left;
+  background: white;
+  border: 1px solid #ddd;
+  z-index: 1000;
+  display: flex;
+  gap: 15px;
+}
+
+.beautyadviceimg {
+  height: 150px;
+  width: 150px;
+  object-fit: contain;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+}
+
+@media (max-width: 600px) {
+  .nav-item {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%; /* appears below navbar */
+  left: 0;
+  width: 320px;
+  text-align: left;
+  background: white;
+  border: 1px solid #ddd;
+  z-index: 1000;
+  display: flex;
+  gap: 15px;
+}
+
+.beautyadviceimg {
+  height: 150px;
+  width: 150px;
+  object-fit: contain;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+}
+
+  .visibilityclass {
+    display: none;
+  }
+}

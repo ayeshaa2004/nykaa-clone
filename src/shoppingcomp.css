@@ -1,0 +1,23 @@
+.shopimg__div {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  margin: 20px;
+}
+.item__title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .shopimg__div {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    margin: 20px;
+  }
+  .item__title {
+    font-size: 10px;
+    font-weight: 500;
+  }
+}

@@ -1,0 +1,25 @@
+.footer5div {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center;
+  text-align: left; /* center text */
+  padding: 40px 0; /* spacing like Nykaa */
+}
+
+.footer5div > div {
+  max-width: 1000px; /* 👈 controls width (IMPORTANT) */
+  width: 100%;
+}
+
+.popularlinks {
+  font-size: 18px;
+  color: rgb(107, 106, 106);
+  margin-bottom: 10px;
+}
+
+.options {
+  font-size: 14px;
+  color: grey;
+  line-height: 1.6; /* 👈 makes it readable */
+  word-spacing: 2.5px;
+}
